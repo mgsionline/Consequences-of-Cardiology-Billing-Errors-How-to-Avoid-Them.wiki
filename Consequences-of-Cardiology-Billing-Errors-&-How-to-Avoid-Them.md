@@ -1,3 +1,4 @@
+
 Cardiology billing and coding, requires subject specific comprehension for successful and exact cardiology coding needs and guidance on changes and updates in the cardiology field of medical billing. Individuals who perform coding and billing are confronted with continually advancing treatment and innovation, which are combined with coding guidelines and consistent changes in cardiology billing. Cardiologists lose a significant percentage of their profit each day because of the billing error. It decreases the overall profitability in cardiology practice. Error free cardiology billing is significant to reduce claim denials rate and guarantee on-time reimbursement.
 
 ## **Tips to Avoid Cardiology Medical Billing Errors**
